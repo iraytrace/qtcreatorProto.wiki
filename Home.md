@@ -1,0 +1,1 @@
+This project is a prototype Qt Widgets application with the basic functions of File->Open... Recent Files, QSettings
